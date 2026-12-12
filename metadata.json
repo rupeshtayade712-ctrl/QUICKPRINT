@@ -1,0 +1,6 @@
+{
+  "name": "QRPrint",
+  "description": "QR-based smart Xerox and document printing platform for local print shops in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
